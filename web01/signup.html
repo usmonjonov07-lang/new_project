@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - Amazon</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="brand" href="./index.html" aria-label="Amazon home">
+            <img class="amazon_logo" src="./images/amazon.png" alt="Amazon">
+        </a>
+        <nav class="signup-nav" aria-label="Account navigation">
+            <a class="nav-link" href="./index.html">Home</a>
+            <a class="nav-link" href="./products.html">Products</a>
+        </nav>
+    </header>
+
+    <main class="signup-container">
+        <section class="signup-card">
+            <h1>Create account</h1>
+            <p class="signup-intro">Enter your details to get started.</p>
+
+            <form class="signup-form" id="signup-form">
+                <label for="full-name">Your name</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+                <small>Use at least 8 characters.</small>
+
+                <label for="confirm-password">Re-enter password</label>
+                <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required>
+
+                <button class="signup-button" type="submit">Create your account</button>
+            </form>
+
+            <p class="signup-message" id="signup-message" role="status" hidden></p>
+            <p class="signup-note">This demo checks the form in your browser. Account creation requires a server.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="back-to-top" href="#">Back to top</a>
+        <div class="footer-content">
+            <a href="./index.html"><strong>Amazon</strong></a>
+            <p>© 2026 Amazon-style demo page</p>
+        </div>
+    </footer>
+    <script src="./signup.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Amazon</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="brand" href="./index.html" aria-label="Amazon home">
+            <img class="amazon_logo" src="./images/amazon.png" alt="Amazon">
+        </a>
+
+        <div class="delivery">
+            <span class="delivery-label">Deliver to</span>
+            <strong><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Japan</strong>
+        </div>
+
+        <form class="search" role="search">
+            <label class="sr-only" for="search">Search products</label>
+            <select aria-label="Search category">
+                <option>All</option>
+                <option>Electronics</option>
+                <option>Fashion</option>
+            </select>
+            <input id="search" type="search" placeholder="Search products">
+            <button type="submit" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+        </form>
+
+        <a class="nav-link" href="./signup.html">Account</a>
+        <a class="nav-link" href="#">Returns</a>
+        <a class="nav-link cart" href="#"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Cart</a>
+    </header>
+
+    <nav class="subnav" aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./products.html" aria-current="page">Products</a>
+    </nav>
+
+    <main class="container products-page">
+        <div class="products-heading">
+            <h1>Featured products</h1>
+            <p>Browse our popular picks.</p>
+        </div>
+
+        <section class="product-grid" id="featured-products" aria-label="Featured products">
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Black wireless headphones">
+                <div class="product-details">
+                    <h2>Wireless Headphones</h2>
+                    <p class="rating" aria-label="Rated 4.5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> <span>4.5</span></p>
+                    <p class="price">$59.99</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Classic wristwatch">
+                <div class="product-details">
+                    <h2>Classic Wristwatch</h2>
+                    <p class="rating" aria-label="Rated 4 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span>4.0</span></p>
+                    <p class="price">$79.00</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Red running shoe">
+                <div class="product-details">
+                    <h2>Running Shoes</h2>
+                    <p class="rating" aria-label="Rated 5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span>5.0</span></p>
+                    <p class="price">$64.50</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Laptop computer">
+                <div class="product-details">
+                    <h2>Laptop Computer</h2>
+                    <p class="rating" aria-label="Rated 4.5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> <span>4.5</span></p>
+                    <p class="price">$499.00</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Digital camera">
+                <div class="product-details">
+                    <h2>Digital Camera</h2>
+                    <p class="rating" aria-label="Rated 4.5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> <span>4.5</span></p>
+                    <p class="price">$349.99</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Travel backpack">
+                <div class="product-details">
+                    <h2>Travel Backpack</h2>
+                    <p class="rating" aria-label="Rated 4 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span>4.0</span></p>
+                    <p class="price">$42.00</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Portable Bluetooth speaker">
+                <div class="product-details">
+                    <h2>Bluetooth Speaker</h2>
+                    <p class="rating" aria-label="Rated 4.5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> <span>4.5</span></p>
+                    <p class="price">$39.99</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Sunglasses">
+                <div class="product-details">
+                    <h2>Classic Sunglasses</h2>
+                    <p class="rating" aria-label="Rated 4 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span>4.0</span></p>
+                    <p class="price">$24.99</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Stack of books">
+                <div class="product-details">
+                    <h2>Everyday Reading Book</h2>
+                    <p class="rating" aria-label="Rated 5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span>5.0</span></p>
+                    <p class="price">$16.50</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Small indoor plant">
+                <div class="product-details">
+                    <h2>Indoor Table Plant</h2>
+                    <p class="rating" aria-label="Rated 4.5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> <span>4.5</span></p>
+                    <p class="price">$19.00</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Modern wooden chair">
+                <div class="product-details">
+                    <h2>Modern Accent Chair</h2>
+                    <p class="rating" aria-label="Rated 4 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span>4.0</span></p>
+                    <p class="price">$129.00</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Coffee and coffee-making accessories">
+                <div class="product-details">
+                    <h2>Coffee Maker Set</h2>
+                    <p class="rating" aria-label="Rated 4.5 out of 5"><span class="rating-stars" aria-hidden="true"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></span> <span>4.5</span></p>
+                    <p class="price">$54.95</p>
+                    <button type="button" class="buy-button">Add to Cart</button>
+                </div>
+            </article>
+        </section>
+
+        <section class="deal-carousel" aria-label="Featured deals">
+            <div class="carousel-heading">
+                <div>
+                    <h2>Explore more deals</h2>
+                    <p>Swipe or use the arrows to browse.</p>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-button" type="button" data-carousel-direction="-1" aria-label="Previous deal">
+                        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                    </button>
+                    <button class="carousel-button" type="button" data-carousel-direction="1" aria-label="Next deal">
+                        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="carousel-track" id="featured-carousel" tabindex="0" aria-label="Featured deals carousel">
+                <article class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Wireless headphones">
+                    <div class="carousel-copy">
+                        <p class="carousel-kicker">Featured deal</p>
+                        <h3>Find your sound</h3>
+                        <p>Explore headphones and audio accessories for every day.</p>
+                        <a href="#featured-products">Shop featured products</a>
+                    </div>
+                </article>
+                <article class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Red running shoe">
+                    <div class="carousel-copy">
+                        <p class="carousel-kicker">Featured deal</p>
+                        <h3>Ready, set, go</h3>
+                        <p>Discover comfortable picks for your next adventure.</p>
+                        <a href="#featured-products">Shop featured products</a>
+                    </div>
+                </article>
+                <article class="carousel-slide">
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Laptop computer">
+                    <div class="carousel-copy">
+                        <p class="carousel-kicker">Featured deal</p>
+                        <h3>Power your day</h3>
+                        <p>Browse tech essentials for work, study, and play.</p>
+                        <a href="#featured-products">Shop featured products</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="back-to-top" href="#">Back to top</a>
+        <div class="footer-content">
+            <a href="./index.html"><strong>Amazon</strong></a>
+            <p>© 2026 Amazon-style demo page</p>
+            <p><span class="ai-gmail">usmonjonov07@icloud.com</span></p>
+        </div>
+    </footer>
+    <script src="./control.js" defer></script>
+</body>
+</html>

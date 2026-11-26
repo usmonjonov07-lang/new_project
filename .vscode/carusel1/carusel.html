@@ -1,0 +1,95 @@
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karusel</title>
+<style>
+:root{--bg:#e3e6e6;--nav:#131921;--nav2:#232f3e;--card:#fff;--text:#0f1111;--accent:#febd69;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1417;--card:#1b232b;--text:#e8eaeb}}
+:root[data-theme="dark"]{--bg:#0f1417;--card:#1b232b;--text:#e8eaeb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Arial,sans-serif}
+.top{background:var(--nav);color:#fff;display:flex;gap:12px;align-items:center;padding:10px 14px}
+.logo{font-weight:700;font-size:20px;color:#fff}
+.search{flex:1;display:flex;max-width:700px}
+.search input{flex:1;min-width:0;padding:9px 10px;border:0;border-radius:4px 0 0 4px;font-size:15px}
+.search button{border:0;background:var(--accent);padding:0 14px;border-radius:0 4px 4px 0;font-size:16px;cursor:pointer}
+.sub{background:var(--nav2);color:#fff;padding:7px 14px;font-size:14px;overflow-x:auto;white-space:nowrap}
+.sub span{margin-right:18px}
+.hero{position:relative;max-width:1500px;margin:0 auto;overflow:hidden}
+.track{display:flex;transition:transform .6s ease}
+.slide{min-width:100%;height:clamp(220px,38vw,400px);display:flex;align-items:center;padding:0 9%;color:#fff;position:relative}
+.slide h2{font-size:clamp(24px,4.4vw,48px);margin:0 0 8px;max-width:11em;line-height:1.1}
+.slide p{margin:0 0 16px;font-size:clamp(14px,1.8vw,20px);opacity:.92}
+.slide a{background:var(--accent);color:#111;padding:9px 18px;border-radius:20px;text-decoration:none;font-weight:600}
+.slide .ico{position:absolute;right:9%;font-size:clamp(80px,16vw,200px);opacity:.9}
+.s1{background:linear-gradient(120deg,#0b3d5c,#2a8fbd)}
+.s2{background:linear-gradient(120deg,#5b1f3a,#d4577f)}
+.s3{background:linear-gradient(120deg,#1f4d2b,#6bbf59)}
+.s4{background:linear-gradient(120deg,#3a2a6b,#8a6bde)}
+.s5{background:linear-gradient(120deg,#7a3b00,#f0a23b)}
+.fade{position:absolute;left:0;right:0;bottom:0;height:110px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.arrow{position:absolute;top:0;height:calc(100% - 110px);width:56px;border:0;background:transparent;color:#fff;font-size:34px;cursor:pointer;z-index:2}
+.arrow:hover{background:rgba(0,0,0,.18)}
+.arrow:focus-visible,.dots button:focus-visible{outline:3px solid var(--accent)}
+.prev{left:0}.next{right:0}
+.dots{position:absolute;left:0;right:0;bottom:122px;display:flex;justify-content:center;gap:8px;z-index:2}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.5);padding:0;cursor:pointer}
+.dots button[aria-current="true"]{background:#fff;transform:scale(1.25)}
+.cards{max-width:1500px;margin:-90px auto 24px;padding:0 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;position:relative;z-index:3}
+.card{background:var(--card);padding:16px;border-radius:2px}
+.card h3{margin:0 0 10px;font-size:20px}
+.card .grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.card .grid div{aspect-ratio:1;display:grid;place-items:center;font-size:40px;background:var(--bg);border-radius:2px}
+.card a{display:inline-block;margin-top:10px;font-size:14px;color:#007185;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.track{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo">do'kon</div>
+  <form class="search" onsubmit="return false"><input placeholder="Qidirish" aria-label="Qidirish"><button aria-label="Qidirish">🔍</button></form>
+</header>
+<nav class="sub"><span>Hammasi</span><span>Bugungi takliflar</span><span>Elektronika</span><span>Kitoblar</span><span>Uy-ro'zg'or</span><span>Kiyim</span></nav>
+
+<section class="hero" aria-roledescription="karusel" aria-label="Asosiy bannerlar">
+  <div class="track" id="track">
+    <div class="slide s1"><div><h2>Yangi telefonlar</h2><p>Eng yaxshi narxlarda</p><a href="#">Xarid qilish</a></div><div class="ico">📱</div></div>
+    <div class="slide s2"><div><h2>Moda haftaligi</h2><p>50% gacha chegirma</p><a href="#">Ko'rish</a></div><div class="ico">👗</div></div>
+    <div class="slide s3"><div><h2>Uy va bog' uchun</h2><p>Bahorgi yangiliklar</p><a href="#">Tanlash</a></div><div class="ico">🪴</div></div>
+    <div class="slide s4"><div><h2>Yangi kitoblar</h2><p>Bepul yetkazib berish</p><a href="#">Kitoblar</a></div><div class="ico">📚</div></div>
+    <div class="slide s5"><div><h2>Sport mahsulotlari</h2><p>Mashq uchun hammasi</p><a href="#">Ochish</a></div><div class="ico">🏀</div></div>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="Oldingi">‹</button>
+  <button class="arrow next" id="next" aria-label="Keyingi">›</button>
+  <div class="dots" id="dots"></div>
+  <div class="fade"></div>
+</section>
+
+<section class="cards">
+  <div class="card"><h3>Elektronika</h3><div class="grid"><div>🎧</div><div>⌚</div><div>💻</div><div>📷</div></div><a href="#">Hammasini ko'rish</a></div>
+  <div class="card"><h3>Uy-ro'zg'or</h3><div class="grid"><div>🛋️</div><div>🍳</div><div>💡</div><div>🛏️</div></div><a href="#">Hammasini ko'rish</a></div>
+  <div class="card"><h3>Kiyim</h3><div class="grid"><div>👟</div><div>🧥</div><div>👜</div><div>🕶️</div></div><a href="#">Hammasini ko'rish</a></div>
+  <div class="card"><h3>O'yinchoqlar</h3><div class="grid"><div>🧸</div><div>🧩</div><div>🚗</div><div>🎨</div></div><a href="#">Hammasini ko'rish</a></div>
+</section>
+
+<script>
+const track=document.getElementById('track'),dotsEl=document.getElementById('dots');
+const n=track.children.length;let i=0,timer;
+for(let k=0;k<n;k++){const b=document.createElement('button');b.setAttribute('aria-label','Slayd '+(k+1));b.onclick=()=>{go(k);restart()};dotsEl.appendChild(b)}
+function go(k){i=(k+n)%n;track.style.transform='translateX('+(-i*100)+'%)';[...dotsEl.children].forEach((d,j)=>d.setAttribute('aria-current',j===i))}
+function restart(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)timer=setInterval(()=>go(i+1),5000)}
+document.getElementById('prev').onclick=()=>{go(i-1);restart()};
+document.getElementById('next').onclick=()=>{go(i+1);restart()};
+const hero=document.querySelector('.hero');
+hero.onmouseenter=()=>clearInterval(timer);hero.onmouseleave=restart;
+let sx=null;hero.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+hero.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40){go(i+(d<0?1:-1));restart()}sx=null});
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){go(i-1);restart()}if(e.key==='ArrowRight'){go(i+1);restart()}});
+go(0);restart();
+</script>
+</body>
+</html>

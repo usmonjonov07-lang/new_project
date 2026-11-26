@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon - Home</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="brand" href="#" aria-label="Amazon home">
+            <img class="amazon_logo" src="./images/amazon.png" alt="Amazon">
+        </a>
+
+        <div class="delivery">
+            <span class="delivery-label">Deliver to</span>
+            <strong><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Japan</strong>
+        </div>
+
+        <form class="search" role="search">
+            <label class="sr-only" for="search">Search Amazon</label>
+            <select aria-label="Search category">
+                <option>All</option>
+                <option>Books</option>
+                <option>Electronics</option>
+            </select>
+            <input id="search" type="search" placeholder="Search Amazon">
+            <button type="submit" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+        </form>
+
+        <a class="nav-link" href="./signup.html">Account</a>
+        <a class="nav-link" href="#">Returns</a>
+        <a class="nav-link cart" href="#"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i> Cart</a>
+    </header>
+
+    <nav class="subnav" aria-label="Main navigation">
+        <a href="#">All</a>
+        <a href="./products.html">Products</a>
+        <a href="#">Customer Service</a>
+        <a href="#">Gift Cards</a>
+    </nav>
+    <Carusel/>
+<!-- 
+    <main class="container">
+        <section class="welcome">
+            <h1>Welcome to Amazon</h1>
+            <p>Discover products for your everyday needs.</p>
+        </section>
+
+        <section class="content-grid" aria-label="Featured categories">
+            <article class="content-card">
+                <h2>Electronics</h2>
+                <p>Explore devices and accessories.</p>
+                <a href="#">Explore electronics</a>
+            </article>
+            <article class="content-card">
+                <h2>Books</h2>
+                <p>Find your next favorite read.</p>
+                <a href="#">Browse books</a>
+            </article>
+            <article class="content-card">
+                <h2>Home &amp; Kitchen</h2>
+                <p>Ideas and essentials for your home.</p>
+                <a href="#">Shop home</a>
+            </article>
+        </section>
+    </main> -->
+
+    <footer class="footer">
+        <a class="back-to-top" href="#">Back to top</a>
+        <div class="footer-content">
+            <strong>Amazon</strong>
+            <p>© 2026 Amazon-style demo page</p>
+        </div>
+    </footer>
+</body>
+</html>

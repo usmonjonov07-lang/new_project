@@ -1,0 +1,521 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #17202a;
+    background: #e8edf2;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navbar {
+    min-height: 76px;
+    padding: 10px 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #fff;
+    background: #131921;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    flex: 0 0 110px;
+}
+
+.amazon_logo {
+    display: block;
+    width: 100px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.delivery {
+    min-width: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.delivery-label {
+    color: #c5c9ce;
+    font-size: 12px;
+}
+
+.search {
+    height: 42px;
+    display: flex;
+    flex: 1;
+    min-width: 150px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.search select,
+.search input,
+.search button {
+    border: 0;
+    font-size: 15px;
+}
+
+.search select {
+    width: 65px;
+    padding: 0 8px;
+    background: #e6e6e6;
+}
+
+.search input {
+    width: 100%;
+    min-width: 0;
+    padding: 0 12px;
+}
+
+.search button {
+    width: 48px;
+    color: #17202a;
+    background: #febd69;
+    cursor: pointer;
+}
+
+.nav-link {
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cart {
+    font-size: 16px;
+}
+
+.subnav {
+    min-height: 40px;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: #fff;
+    background: #232f3e;
+    font-size: 14px;
+}
+
+.container {
+    width: min(1100px, calc(100% - 40px));
+    min-height: 55vh;
+    margin: 28px auto;
+}
+
+.welcome {
+    margin-bottom: 20px;
+    padding: 28px;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.welcome h1 {
+    margin: 0 0 8px;
+}
+
+.welcome p {
+    margin: 0;
+    color: #52616b;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.content-card {
+    min-height: 180px;
+    padding: 24px;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.content-card h2 {
+    margin-top: 0;
+}
+
+.content-card a {
+    color: #007185;
+}
+
+.footer {
+    color: #fff;
+    background: #131a22;
+    text-align: center;
+}
+
+.back-to-top {
+    display: block;
+    padding: 14px;
+    background: #37475a;
+}
+
+.footer-content {
+    padding: 24px;
+}
+
+.footer-content p {
+    margin-bottom: 0;
+    color: #c5c9ce;
+    font-size: 13px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.products-heading {
+    margin-bottom: 20px;
+}
+
+.products-heading h1 {
+    margin-bottom: 6px;
+}
+
+.products-heading p {
+    margin-top: 0;
+    color: #52616b;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.product-card {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 6px;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.product-card:hover,
+.product-card:focus-within {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 16%);
+    background-color: #e5e7eb;
+}
+
+.product-card:hover > img,
+.product-card:focus-within > img {
+    background-color: #e5e7eb;
+}
+
+.product-card > img {
+    width: 100%;
+    height: 210px;
+    padding: 14px;
+    object-fit: contain;
+    background: #fff;
+}
+
+.product-details {
+    flex: 1;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-details h2 {
+    min-height: 44px;
+    margin: 0;
+    font-size: 18px;
+}
+
+.rating {
+    margin: 10px 0;
+    color: #de7921;
+}
+
+.rating .rating-stars {
+    color: #de7921;
+}
+
+.rating span {
+    color: #52616b;
+    font-size: 13px;
+}
+
+.price {
+    margin: 0 0 14px;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.buy-button {
+    margin-top: auto;
+    padding: 10px;
+    border: 0;
+    border-radius: 20px;
+    background: #ffd814;
+    cursor: pointer;
+}
+
+.deal-carousel {
+    margin-top: 40px;
+}
+
+.carousel-heading {
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.carousel-heading h2 {
+    margin: 0 0 6px;
+}
+
+.carousel-heading p {
+    margin: 0;
+    color: #52616b;
+}
+
+.carousel-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.carousel-button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #c5c9ce;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+}
+
+.carousel-button:hover,
+.carousel-button:focus-visible {
+    background: #e5e7eb;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    min-height: 280px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    scroll-snap-align: start;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.carousel-slide > img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+}
+
+.carousel-copy {
+    padding: 32px;
+    align-self: center;
+}
+
+.carousel-copy h3 {
+    margin: 8px 0;
+    font-size: 28px;
+}
+
+.carousel-copy p {
+    color: #52616b;
+}
+
+.carousel-copy .carousel-kicker {
+    margin: 0;
+    color: #007185;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.carousel-copy a {
+    display: inline-block;
+    margin-top: 8px;
+    color: #007185;
+    font-weight: 700;
+}
+
+@media (max-width: 720px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 10px 16px;
+    }
+
+    .brand {
+        flex-basis: 80px;
+    }
+
+    .amazon_logo {
+        width: 76px;
+    }
+
+    .search {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    .subnav {
+        padding: 10px 16px;
+        gap: 16px;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .content-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel-slide {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel-slide > img {
+        height: 180px;
+        min-height: 180px;
+    }
+
+    .carousel-copy {
+        padding: 20px;
+    }
+}
+
+@media (min-width: 480px) and (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.signup-nav {
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.signup-container {
+    width: min(440px, calc(100% - 32px));
+    min-height: 65vh;
+    margin: 36px auto;
+}
+
+.signup-card {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #d5d9d9;
+    border-radius: 6px;
+}
+
+.signup-card h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+}
+
+.signup-intro,
+.signup-note {
+    color: #52616b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.signup-form {
+    display: grid;
+    gap: 8px;
+}
+
+.signup-form label {
+    margin-top: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.signup-form input {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #888c8c;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.signup-form input:focus {
+    outline: 2px solid #007185;
+    outline-offset: 1px;
+}
+
+.signup-form small {
+    color: #52616b;
+}
+
+.signup-button {
+    min-height: 40px;
+    margin-top: 14px;
+    border: 1px solid #fcd200;
+    border-radius: 20px;
+    background: #ffd814;
+    cursor: pointer;
+    font: inherit;
+}
+
+.signup-button:hover {
+    background: #f7ca00;
+}
+
+.signup-message {
+    margin: 16px 0 0;
+    color: #007600;
+    font-size: 14px;
+}
+
+.signup-note {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 720px) {
+    .signup-nav {
+        gap: 14px;
+    }
+
+    .signup-card {
+        padding: 22px;
+    }
+}
